@@ -4,4 +4,5 @@ The Art Gallery provides insight into this and past generations' most creative w
 
 # Featuring works from arts like
 **Leonardo Da Vinci**
+
 ![](http://www.leonardodavinci.net/images/leonardo-da-vinci.jpg)
