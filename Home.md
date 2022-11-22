@@ -12,11 +12,14 @@ The Art Gallery provides insight into this and past generations' most creative w
 **Robert Lyn Nelson**
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/ca/RobertLynNelson.jpg)
-https://upload.wikimedia.org/wikipedia/commons/c/ca/RobertLynNelson.jpg
+
+(https://upload.wikimedia.org/wikipedia/commons/c/ca/RobertLynNelson.jpg)
+
 
 **Vincent van Gogh**
 
 ![](https://cdn.britannica.com/36/69636-050-81A93193/Self-Portrait-artist-panel-board-Vincent-van-Gogh-1887.jpg)
+
 (https://cdn.britannica.com/36/69636-050-81A93193/Self-Portrait-artist-panel-board-Vincent-van-Gogh-1887.jpg)
 
 ### AND MANY MORE!!
